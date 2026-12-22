@@ -6,21 +6,15 @@ export class Ball {
   }
   reset(x, y) {
     Object.assign(this, { x, y, vx: 0, vy: 0 });
-    this.lastSafe = [x, y];
   }
   get speed() {
     return Math.hypot(this.vx, this.vy);
   }
   launch(dx, dy, power) {
-    this.lastSafe = [this.x, this.y];
     this.vx = dx * power * BALL.maxSpeed;
     this.vy = dy * power * BALL.maxSpeed;
   }
   stop() {
     this.vx = this.vy = 0;
-  }
-  returnToLastSafe() {
-    [this.x, this.y] = this.lastSafe;
-    this.stop();
   }
 }

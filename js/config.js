@@ -12,8 +12,6 @@ export const BALL = {
 export const PHYSICS = {
   step: 1 / 240,
   friction: 1.2,
-  sandFriction: 6,
-  bumperBounce: 1.2,
   holeRadius: 12,
   captureSpeed: 380,
 };

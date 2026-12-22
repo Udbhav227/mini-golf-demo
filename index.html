@@ -1,24 +1,22 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Fairway Mini Golf</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <main id="wrap">
-      <header id="hud">
-        <span id="hud-hole"></span>
-        <span>Par <b id="hud-par">-</b></span>
-        <span>Strokes <b id="hud-strokes">0</b></span>
-        <span>Total <b id="hud-total">0</b></span>
-      </header>
-      <section id="stage">
-        <canvas id="game"></canvas>
-        <div id="overlay"><div id="card"></div></div>
-      </section>
-    </main>
-    <script type="module" src="js/main.js"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Golf</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="wrap">
+    <header id="hud">
+      <span>Par <b id="hud-par">-</b></span>
+      <span>Strokes <b id="hud-strokes">0</b></span>
+    </header>
+    <section id="stage">
+      <canvas id="game"></canvas>
+      <div id="overlay"><div id="card"></div></div>
+    </section>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
 </html>
