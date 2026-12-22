@@ -14,10 +14,14 @@ const canvas = document.getElementById("game");
 
 new Hud(bus);
 const game = new Game({
-  bus, level: LEVEL,
+  bus,
+  level: LEVEL,
   physics: new Physics(),
   aim: new AimController(canvas, bus),
-  overlay: new Overlay(document.getElementById("overlay"), document.getElementById("card")),
+  overlay: new Overlay(
+    document.getElementById("overlay"),
+    document.getElementById("card"),
+  ),
 });
 const renderer = new Renderer(canvas);
 
@@ -27,4 +31,7 @@ document.addEventListener("click", (e) => {
   if (el) bus.emit(`ui:${el.dataset.action}`);
 });
 
-new Loop((dt) => game.update(dt), () => renderer.draw(game.frame)).start();
+new Loop(
+  (dt) => game.update(dt),
+  () => renderer.draw(game.frame),
+).start();
